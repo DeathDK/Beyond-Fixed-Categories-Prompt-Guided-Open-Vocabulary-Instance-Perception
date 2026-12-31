@@ -95,7 +95,6 @@ Key scripts:
 | `tools/eval_openworld.py` | single-checkpoint open-world eval |
 | `tools/infer_openworld.py` | single stereo pair open-world infer + point cloud |
 | `tools/measure_ours_efficiency.py` | known-path FLOPs / params / latency |
-| `tools/measure_full_system_efficiency.py` | full system (known + GDINO + SAM2) |
 | `tools/ablation_openworld.py` | G0 / fusion mode ablation entry |
 
 ---
@@ -577,13 +576,7 @@ Known path only:
 python tools/measure_ours_efficiency.py
 ```
 
-Full system (known + Grounding DINO + SAM2):
-
-```bash
-python tools/measure_full_system_efficiency.py
-```
-
-These scripts report parameters, FLOPs (where measurable), and latency. SAM2 FLOPs may be estimated when `thop` cannot wrap the HF module directly; see script logs/JSON for the method used.
+This script reports parameters, FLOPs, and latency for the trainable LightStereo multi-task network.
 
 ---
 
